@@ -1,11 +1,11 @@
-# 💰 Smart Expense Tracker using Django
+#  Smart Expense Tracker using Django
 
-## 📌 Introduction
+##  Introduction
 The Smart Expense Tracker is a Django-based web application developed to help users track, organize, and analyze their daily expenses in an efficient and user-friendly way. The system provides smart category prediction, financial insights, visual analytics, and report exporting features to improve personal budgeting and spending awareness.
 
 ---
 
-## 🎯 Project Objectives
+##  Project Objectives
 - To simplify personal expense management
 - To provide smart expense categorization
 - To visualize spending patterns using charts
@@ -14,20 +14,20 @@ The Smart Expense Tracker is a Django-based web application developed to help us
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
-### 🔐 User Authentication
+###  User Authentication
 - Secure Signup/Login system
 - User-specific expense management
 - Session handling using Django Authentication
 
-### ➕ Expense Management
+###  Expense Management
 - Add new expenses
 - Edit existing expenses
 - Delete unwanted expenses
 - Store expense details securely
 
-### 🤖 Smart Category Prediction
+###  Smart Category Prediction
 Automatically predicts categories based on keywords.
 
 Examples:
@@ -35,27 +35,27 @@ Examples:
 - Pizza → Food
 - Recharge → Bills
 
-### 📅 Date-wise Filtering
+###  Date-wise Filtering
 Users can filter expenses by:
 - Today
 - This Week
 - This Month
 
-### 🔍 Search Functionality
+###  Search Functionality
 Search expenses using description keywords.
 
-### 📊 Expense Visualization
+###  Expense Visualization
 Interactive charts using Chart.js:
 - Pie Chart
 - Monthly Trends
 - Category-wise Analysis
 
-### 📁 Export Reports
+###  Export Reports
 Download expense reports in:
 - CSV Format
 - PDF Format
 
-### 💡 Smart Spending Insights
+###  Smart Spending Insights
 Displays spending health status:
 - Good
 - Warning
@@ -63,7 +63,7 @@ Displays spending health status:
 
 ---
 
-## 🛠 Technologies Used
+##  Technologies Used
 
 ### Frontend
 - HTML5
@@ -83,7 +83,7 @@ Displays spending health status:
 
 ---
 
-## 🧠 System Workflow
+##  System Workflow
 
 1. User registers and logs into the system
 2. User accesses personal dashboard
@@ -96,7 +96,7 @@ Displays spending health status:
 
 ---
 
-## 📂 Modules in the Project
+##  Modules in the Project
 
 ### Authentication Module
 Handles:
@@ -129,7 +129,7 @@ Handles:
 
 ---
 
-## ⚙ Installation Guide
+##  Installation Guide
 
 ### Step 1: Clone Repository
 git clone <repository-link>
@@ -157,7 +157,7 @@ http://127.0.0.1:8000/
 
 ---
 
-## 📊 Dashboard Features
+##  Dashboard Features
 
 The dashboard displays:
 - Total Expenses
@@ -170,7 +170,7 @@ The dashboard displays:
 
 ---
 
-## 🔐 Security Features
+##  Security Features
 - User authentication protection
 - User-specific data isolation
 - CSRF protection
@@ -178,7 +178,7 @@ The dashboard displays:
 
 ---
 
-## 📈 Future Enhancements
+##  Future Enhancements
 - AI-powered prediction system
 - Mobile application support
 - Budget notifications
@@ -189,7 +189,7 @@ The dashboard displays:
 
   ---
 
-## 📸 Screenshots
+##  Screenshots
 Add project screenshots here:
 - Login Page
 - Dashboard
@@ -199,11 +199,11 @@ Add project screenshots here:
 
 ---
 
-## 👨‍💻 Author
+##  Author
 Developed by:
 Malathika P
 
 ---
 
-## 📜 Conclusion
+##  Conclusion
 The Smart Expense Tracker is a simple, secure, and intelligent financial management application that helps users monitor and analyze expenses effectively. The project demonstrates full-stack Django development with real-world financial tracking functionalities.
